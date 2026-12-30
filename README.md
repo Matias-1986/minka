@@ -27,6 +27,12 @@ Plataforma de inversión en activos del mundo real (RWA): exploración de oportu
 
 Detalle de módulos, flujos y seguridad: **[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)**.
 
+## Stellar Testnet
+
+El piloto emite `MINCATOKEN` en Stellar Testnet. Las cuentas, la emisión y los hashes públicos están en **[STELLAR_INTEGRATION.md](./STELLAR_INTEGRATION.md)** y en `server/stellar/issued-asset.json`. La página **[public/postulacion.html](./public/postulacion.html)** resume el recorrido demostrable y la evidencia on-chain.
+
+El activo es de demostración. No otorga un derecho real sobre ningún proyecto. Mainnet no forma parte de esta entrega.
+
 Documentación de API: [server/docs/API.md](./server/docs/API.md), [server/docs/ADMIN_API.md](./server/docs/ADMIN_API.md), [server/docs/DATABASE.md](./server/docs/DATABASE.md).
 
 ## Requisitos
