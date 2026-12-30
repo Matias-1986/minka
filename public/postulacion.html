@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>MINCA — postulación</title>
+    <style>
+      @font-face { font-family: Inter; src: url(/fonts/Inter-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+      @font-face { font-family: Inter; src: url(/fonts/Inter-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+      @font-face { font-family: Inter; src: url(/fonts/Inter-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+      :root { color: #1a1a1a; background: #fafafa; font-family: Inter, sans-serif; }
+      body { margin: 0; }
+      main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+      h1 { font-size: 32px; line-height: 1.15; margin: 0 0 12px; }
+      h2 { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #888; margin: 36px 0 12px; }
+      p, li { font-size: 16px; line-height: 1.6; }
+      a { color: #1a1a1a; }
+      .lead { color: #444; }
+      .card { background: #fff; border: 1px solid #efefef; border-radius: 16px; padding: 8px 20px; }
+      .row { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #f0f0f0; }
+      .row:last-child { border-bottom: 0; }
+      .label { color: #888; }
+      .value { font-weight: 600; text-align: right; }
+      code { font-size: 13px; word-break: break-all; }
+      .note { color: #666; font-size: 14px; }
+      ul { padding-left: 20px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="label">Stellar Testnet · piloto funcionando</p>
+      <h1>Una inversión, dos aprobaciones y un hash en Stellar Expert.</h1>
+      <p class="lead">
+        MINCA ya no es un diseño de Figma con movimientos simulados. El piloto permite
+        registrar una inversión, dejarla pendiente, acreditarla con dos personas distintas
+        y entregar <strong>MINCATOKEN</strong> en Stellar Testnet. El éxito se marca cuando
+        Horizon devuelve el hash.
+      </p>
+
+      <h2>Alcance para demostrar</h2>
+      <p>
+        El recorrido que se puede terminar y mostrar es uno solo:
+      </p>
+      <ul>
+        <li>La persona entra, elige un proyecto y confirma el monto.</li>
+        <li>El pago queda pendiente. El fondeo todavía no cambia y todavía no hay tokens.</li>
+        <li>Una persona del backoffice propone la acreditación.</li>
+        <li>Otra persona la aprueba. Recién ahí se entregan las unidades.</li>
+        <li>La posición muestra el hash y el enlace a Stellar Expert.</li>
+      </ul>
+      <p>
+        El catálogo, la verificación de identidad, el backoffice y la seguridad acompañan
+        ese circuito. La demo que hay que mirar es la entrega confirmada del token.
+      </p>
+
+      <h2>Cómo se usa Stellar</h2>
+      <p>
+        MINCA usa <code>@stellar/stellar-sdk</code> sobre Stellar Testnet. El activo es
+        clásico: <strong>MINCATOKEN</strong>. No hay contrato Soroban. Mainnet está bloqueado
+        en el servidor.
+      </p>
+      <p>
+        El servidor crea la cuenta de la persona, abre la trustline y envía una unidad por
+        cada dólar de capital invertido. La clave queda en el servidor, cifrada. SEP-53 se
+        usa para probar control de una billetera: guardar la dirección pública no alcanza.
+      </p>
+      <p>
+        Stellar es la pieza clave porque deja la emisión y el envío en un registro público.
+        El pago en pesos, dólares o stablecoin lo registra MINCA. La red muestra cuántas
+        unidades salieron, desde qué cuenta y hacia qué cuenta.
+      </p>
+
+      <h2>Evidencia on-chain</h2>
+      <div class="card">
+        <div class="row"><span class="label">Red</span><span class="value">Testnet</span></div>
+        <div class="row"><span class="label">Activo</span><span class="value"><a href="https://stellar.expert/explorer/testnet/asset/MINCATOKEN-GA2YG2LK7NLZI32AGDDHBVUN52YYRFON5JJ2SHXRSVJZTXIEWRXWSACD">MINCATOKEN</a></span></div>
+        <div class="row"><span class="label">Emisor</span><span class="value"><a href="https://stellar.expert/explorer/testnet/account/GA2YG2LK7NLZI32AGDDHBVUN52YYRFON5JJ2SHXRSVJZTXIEWRXWSACD"><code>GA2YG2LK7NLZI32AGDDHBVUN52YYRFON5JJ2SHXRSVJZTXIEWRXWSACD</code></a></span></div>
+        <div class="row"><span class="label">Distribución</span><span class="value"><a href="https://stellar.expert/explorer/testnet/account/GD6XIIHWMRSEOIGGAVY4GC5W3WUW54WIWJ5ECH3JJNEIXKADZUKSAF47"><code>GD6XIIHWMRSEOIGGAVY4GC5W3WUW54WIWJ5ECH3JJNEIXKADZUKSAF47</code></a></span></div>
+        <div class="row">
+          <span class="label">Trustline de distribución</span>
+          <span class="value"><a href="https://stellar.expert/explorer/testnet/tx/b2dccd126f7d2beac96af140c4b57371b5d9be78ff29637d5506d285c9424815">b2dccd12…4815</a></span>
+        </div>
+        <div class="row">
+          <span class="label">Emisión inicial</span>
+          <span class="value"><a href="https://stellar.expert/explorer/testnet/tx/91e4e35f087e85896d377551a816f17b11ac548309a96a36679d21fa3322d9ee">91e4e35f…d9ee</a></span>
+        </div>
+        <div class="row">
+          <span class="label">Entrega de 30.000</span>
+          <span class="value"><a href="https://stellar.expert/explorer/testnet/tx/de9b607b6a75ece8ee086f63201650938160cc999961d27a472fff29dab98bea">de9b607b…8bea</a></span>
+        </div>
+        <div class="row">
+          <span class="label">Entrega INV-20261221-68823</span>
+          <span class="value"><a href="https://stellar.expert/explorer/testnet/tx/6507b67c93da403b73ce3e8f999a199f04ee91f92b0163d21ce9e0ebbbcc6e15">6507b67c…6e15</a></span>
+        </div>
+      </div>
+      <p class="note">
+        Horizon confirmó esas transacciones. El 26 de diciembre de 2026 el asset
+        MINCATOKEN tenía 158.000 unidades en cuentas autorizadas.
+      </p>
+
+      <h2>Qué funciona hoy</h2>
+      <p>
+        En el piloto local ya se puede crear la cuenta, activar el segundo factor,
+        verificar identidad, invertir, acreditar con dos personas y recibir MINCATOKEN
+        con hash confirmado. El backoffice publica proyectos y opera esa acreditación.
+      </p>
+      <p>
+        Esta versión es de demostración. MINCATOKEN no otorga un derecho real sobre el
+        proyecto, ni es un valor negociable, ni un depósito bancario. No hay mainnet.
+      </p>
+      <p class="note">Activo de demostración en Stellar Testnet. No otorga un derecho real sobre ningún proyecto.</p>
+    </main>
+  </body>
+</html>

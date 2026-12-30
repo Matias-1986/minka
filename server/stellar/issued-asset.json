@@ -1,0 +1,20 @@
+{
+  "network": "testnet",
+  "status": "issued",
+  "assetCode": "MINCATOKEN",
+  "assetType": "credit_alphanum12",
+  "opportunitySlug": "residencial-palermo",
+  "opportunityTitle": "Residencial Palermo",
+  "issuerPublicKey": "GA2YG2LK7NLZI32AGDDHBVUN52YYRFON5JJ2SHXRSVJZTXIEWRXWSACD",
+  "distributorPublicKey": "GD6XIIHWMRSEOIGGAVY4GC5W3WUW54WIWJ5ECH3JJNEIXKADZUKSAF47",
+  "issuedAmount": "1000.0000000",
+  "distributorBalance": "1000.0000000",
+  "issuerFundingHash": "3521deb0cfe2a5e431f78ef712e9ee8c619068123afa67eaa3c890bb5bf9fe31",
+  "distributorFundingHash": "cd6592357019d47df762d4e9d34cf446513c84f2778888ada7e2db31da69272f",
+  "trustlineHash": "b2dccd126f7d2beac96af140c4b57371b5d9be78ff29637d5506d285c9424815",
+  "issuanceHash": "91e4e35f087e85896d377551a816f17b11ac548309a96a36679d21fa3322d9ee",
+  "expertTrustlineUrl": "https://stellar.expert/explorer/testnet/tx/b2dccd126f7d2beac96af140c4b57371b5d9be78ff29637d5506d285c9424815",
+  "expertIssuanceUrl": "https://stellar.expert/explorer/testnet/tx/91e4e35f087e85896d377551a816f17b11ac548309a96a36679d21fa3322d9ee",
+  "disclaimer": "Activo de demostración en Stellar Testnet. No otorga un derecho real sobre el proyecto.",
+  "updatedAt": "2026-12-17T12:59:35.932Z"
+}
